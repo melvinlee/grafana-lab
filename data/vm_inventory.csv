@@ -1,0 +1,251 @@
+vm_name,environment,datacenter,cluster,os,os_version,vcpu,memory_gb,disk_gb,power_state,owner_team,application,ip_address,created_date,cpu_util_pct,mem_util_pct,monthly_cost_usd
+dev-clickhouse-01,dev,sg-dc1,sg1-cl03,RHEL,9.4,2,4,50,poweredOn,data,clickhouse,10.1.30.90,2023-11-18,31.7,28.0,57.0
+dev-clickhouse-02,dev,us-east,use-cl02,RHEL,9.4,16,64,200,poweredOn,data,clickhouse,10.3.30.218,2025-12-17,53.7,59.7,564.0
+dev-cms-01,dev,sg-dc1,sg1-cl02,RHEL,9.4,2,4,1000,poweredOn,web,cms,10.1.30.84,2025-07-16,57.8,66.2,152.0
+dev-cms-02,dev,us-east,use-cl01,RHEL,9.4,2,4,1000,poweredOff,web,cms,10.3.30.186,2026-08-17,0.0,0.0,100.0
+dev-cms-03,dev,eu-west,euw-cl01,Windows Server,2019,2,4,50,poweredOn,web,cms,10.4.30.56,2023-01-13,18.2,75.5,57.0
+dev-cms-04,dev,eu-west,euw-cl01,Ubuntu,22.04,2,8,200,poweredOn,web,cms,10.4.30.154,2023-08-09,42.9,44.6,88.0
+dev-consul-01,dev,sg-dc2,sg2-cl02,Windows Server,2022,2,4,100,poweredOn,platform,consul,10.2.30.87,2025-02-14,57.7,52.0,62.0
+dev-consul-02,dev,us-east,use-cl02,Debian,12,2,8,100,poweredOn,platform,consul,10.3.30.17,2026-10-17,29.9,27.9,78.0
+dev-fraud-check-01,dev,sg-dc1,sg1-cl02,Ubuntu,24.04,4,16,1000,poweredOn,payments,fraud-check,10.1.30.25,2024-01-20,67.6,34.9,236.0
+dev-frontend-01,dev,sg-dc2,sg2-cl01,RHEL,9.4,2,4,500,poweredOn,web,frontend,10.2.30.144,2025-07-08,28.4,48.3,102.0
+dev-frontend-02,dev,eu-west,euw-cl01,Windows Server,2019,2,4,50,poweredOn,web,frontend,10.4.30.162,2024-05-03,23.3,45.8,57.0
+dev-gitlab-runner-01,dev,us-east,use-cl02,Windows Server,2022,8,32,100,poweredOn,platform,gitlab-runner,10.3.30.8,2025-11-28,14.5,73.4,282.0
+dev-gitlab-runner-02,dev,sg-dc1,sg1-cl02,Ubuntu,22.04,2,4,1000,poweredOn,platform,gitlab-runner,10.1.30.124,2026-11-18,31.4,42.7,152.0
+dev-gitlab-runner-03,dev,us-east,use-cl02,RHEL,8.10,16,64,200,poweredOn,platform,gitlab-runner,10.3.30.243,2025-07-13,22.6,41.6,564.0
+dev-gitlab-runner-04,dev,sg-dc2,sg2-cl01,Ubuntu,22.04,2,4,200,poweredOn,platform,gitlab-runner,10.2.30.143,2025-11-30,27.9,43.1,72.0
+dev-grafana-01,dev,sg-dc1,sg1-cl02,Ubuntu,24.04,2,4,200,poweredOn,observability,grafana,10.1.30.31,2026-07-20,19.5,47.1,72.0
+dev-grafana-02,dev,sg-dc1,sg1-cl02,Ubuntu,22.04,2,4,1000,poweredOn,observability,grafana,10.1.30.114,2026-03-21,18.9,31.3,152.0
+dev-grafana-03,dev,sg-dc2,sg2-cl02,Ubuntu,22.04,2,4,1000,poweredOn,observability,grafana,10.2.30.222,2022-12-06,24.7,76.7,152.0
+dev-grafana-04,dev,eu-west,euw-cl01,Ubuntu,22.04,2,8,500,poweredOn,observability,grafana,10.4.30.119,2026-06-10,20.5,52.8,118.0
+dev-k8s-node-01,dev,sg-dc1,sg1-cl03,Debian,12,2,4,500,poweredOn,platform,k8s-node,10.1.30.168,2024-11-25,41.1,53.6,102.0
+dev-k8s-node-02,dev,sg-dc1,sg1-cl02,RHEL,9.4,2,8,50,poweredOn,platform,k8s-node,10.1.30.109,2023-03-16,28.6,45.7,73.0
+dev-k8s-node-03,dev,sg-dc2,sg2-cl02,Ubuntu,24.04,8,32,100,poweredOn,platform,k8s-node,10.2.30.237,2024-03-06,44.2,50.0,282.0
+dev-k8s-node-04,dev,eu-west,euw-cl01,RHEL,9.4,2,4,500,poweredOn,platform,k8s-node,10.4.30.217,2022-12-25,38.6,64.7,102.0
+dev-kafka-01,dev,us-east,use-cl02,Ubuntu,22.04,2,8,200,poweredOn,data,kafka,10.3.30.35,2023-07-31,46.3,25.4,88.0
+dev-kafka-02,dev,sg-dc2,sg2-cl02,Ubuntu,22.04,2,4,1000,poweredOn,data,kafka,10.2.30.100,2026-02-17,11.5,34.1,152.0
+dev-kafka-03,dev,us-east,use-cl02,Ubuntu,22.04,4,16,500,poweredOn,data,kafka,10.3.30.60,2024-12-02,17.6,62.2,186.0
+dev-keycloak-01,dev,sg-dc1,sg1-cl01,Ubuntu,22.04,2,8,200,poweredOn,identity,keycloak,10.1.30.77,2024-06-23,48.6,19.7,88.0
+dev-keycloak-02,dev,eu-west,euw-cl01,Ubuntu,24.04,2,8,50,poweredOff,identity,keycloak,10.4.30.164,2023-03-11,0.0,0.0,5.0
+dev-keycloak-03,dev,eu-west,euw-cl01,Windows Server,2019,2,4,200,poweredOn,identity,keycloak,10.4.30.165,2023-09-29,39.4,65.9,72.0
+dev-keycloak-04,dev,sg-dc2,sg2-cl02,Windows Server,2019,2,8,1000,poweredOn,identity,keycloak,10.2.30.105,2025-08-06,46.2,52.3,168.0
+dev-keycloak-05,dev,sg-dc1,sg1-cl02,RHEL,8.10,2,4,200,poweredOn,identity,keycloak,10.1.30.158,2025-06-17,41.2,72.4,72.0
+dev-ldap-01,dev,sg-dc2,sg2-cl02,Windows Server,2019,2,4,100,poweredOff,identity,ldap,10.2.30.164,2024-02-27,0.0,0.0,10.0
+dev-ldap-02,dev,sg-dc1,sg1-cl02,Ubuntu,24.04,2,4,50,poweredOn,identity,ldap,10.1.30.121,2023-02-07,28.9,66.9,57.0
+dev-ldap-03,dev,us-east,use-cl01,Ubuntu,22.04,2,8,1000,poweredOn,identity,ldap,10.3.30.213,2026-10-03,23.5,52.6,168.0
+dev-ldap-04,dev,us-east,use-cl01,Ubuntu,24.04,2,8,100,poweredOn,identity,ldap,10.3.30.14,2024-09-17,19.7,70.7,78.0
+dev-ldap-05,dev,us-east,use-cl01,Ubuntu,24.04,4,16,50,poweredOn,identity,ldap,10.3.30.231,2025-12-29,45.6,54.0,141.0
+dev-ldap-06,dev,eu-west,euw-cl01,Ubuntu,24.04,2,4,100,poweredOn,identity,ldap,10.4.30.106,2024-09-27,19.6,20.1,62.0
+dev-ledger-01,dev,sg-dc2,sg2-cl01,Windows Server,2019,2,8,500,poweredOn,payments,ledger,10.2.30.232,2026-06-18,50.4,40.4,118.0
+dev-ledger-02,dev,sg-dc1,sg1-cl02,Ubuntu,24.04,2,4,200,poweredOn,payments,ledger,10.1.30.101,2024-08-15,60.6,46.2,72.0
+dev-ledger-03,dev,us-east,use-cl01,Ubuntu,24.04,2,4,1000,poweredOn,payments,ledger,10.3.30.230,2023-09-15,27.5,33.8,152.0
+dev-loki-01,dev,sg-dc2,sg2-cl02,Ubuntu,24.04,2,4,200,poweredOn,observability,loki,10.2.30.85,2026-06-07,10.7,61.9,72.0
+dev-nginx-edge-01,dev,sg-dc2,sg2-cl02,Ubuntu,22.04,2,8,200,poweredOn,web,nginx-edge,10.2.30.115,2024-06-08,19.0,27.9,88.0
+dev-nginx-edge-02,dev,sg-dc1,sg1-cl03,Windows Server,2022,2,4,50,poweredOn,web,nginx-edge,10.1.30.244,2025-11-04,38.2,33.7,57.0
+dev-nginx-edge-03,dev,sg-dc1,sg1-cl03,Ubuntu,22.04,2,4,100,poweredOn,web,nginx-edge,10.1.30.77,2025-02-11,20.8,42.2,62.0
+dev-nginx-edge-04,dev,sg-dc1,sg1-cl02,Windows Server,2022,2,4,50,poweredOn,web,nginx-edge,10.1.30.151,2025-03-10,14.4,43.3,57.0
+dev-nginx-edge-05,dev,sg-dc2,sg2-cl01,RHEL,9.4,8,32,50,poweredOn,web,nginx-edge,10.2.30.43,2024-12-27,55.6,39.4,277.0
+dev-payment-api-01,dev,sg-dc1,sg1-cl03,RHEL,9.4,8,32,200,poweredOn,payments,payment-api,10.1.30.156,2026-04-25,81.7,70.9,292.0
+dev-postgres-01,dev,sg-dc1,sg1-cl01,Windows Server,2019,2,8,500,poweredOn,data,postgres,10.1.30.143,2025-04-09,6.5,64.0,118.0
+dev-postgres-02,dev,sg-dc1,sg1-cl02,Ubuntu,22.04,4,16,500,poweredOn,data,postgres,10.1.30.118,2025-01-01,14.1,81.7,186.0
+dev-prometheus-01,dev,us-east,use-cl02,Windows Server,2022,2,8,200,poweredOn,observability,prometheus,10.3.30.55,2023-02-27,38.4,22.7,88.0
+dev-prometheus-02,dev,sg-dc1,sg1-cl03,Windows Server,2022,4,16,50,poweredOn,observability,prometheus,10.1.30.51,2024-09-05,70.9,33.7,141.0
+dev-prometheus-03,dev,sg-dc2,sg2-cl01,Windows Server,2019,16,64,500,poweredOn,observability,prometheus,10.2.30.118,2024-08-04,19.6,60.5,594.0
+dev-prometheus-04,dev,us-east,use-cl01,Ubuntu,24.04,2,8,100,poweredOn,observability,prometheus,10.3.30.122,2025-06-06,6.2,40.6,78.0
+dev-prometheus-05,dev,sg-dc2,sg2-cl01,Windows Server,2022,2,4,200,poweredOn,observability,prometheus,10.2.30.103,2026-05-12,6.6,64.2,72.0
+dev-prometheus-06,dev,sg-dc1,sg1-cl02,Windows Server,2019,2,8,100,poweredOn,observability,prometheus,10.1.30.92,2025-02-03,23.5,26.5,78.0
+dev-spark-worker-01,dev,sg-dc1,sg1-cl01,Ubuntu,24.04,2,4,100,poweredOn,data,spark-worker,10.1.30.80,2024-11-14,20.8,48.3,62.0
+dev-spark-worker-02,dev,sg-dc1,sg1-cl01,RHEL,8.10,2,8,100,poweredOn,data,spark-worker,10.1.30.89,2024-03-10,48.1,62.8,78.0
+dev-vault-01,dev,sg-dc2,sg2-cl02,Ubuntu,22.04,16,64,100,poweredOn,platform,vault,10.2.30.136,2026-04-12,23.4,92.0,554.0
+dev-vault-02,dev,us-east,use-cl02,Ubuntu,22.04,2,4,500,suspended,platform,vault,10.3.30.82,2025-12-11,0.0,0.0,50.0
+dev-vault-03,dev,us-east,use-cl02,Ubuntu,22.04,16,64,100,poweredOn,platform,vault,10.3.30.144,2024-02-19,61.2,43.6,554.0
+dev-vault-04,dev,sg-dc2,sg2-cl01,RHEL,8.10,2,8,1000,poweredOn,platform,vault,10.2.30.78,2025-02-12,32.0,31.1,168.0
+dev-vault-05,dev,sg-dc1,sg1-cl02,Ubuntu,22.04,8,32,200,poweredOn,platform,vault,10.1.30.218,2024-05-07,18.5,51.3,292.0
+dev-vault-06,dev,sg-dc2,sg2-cl02,Ubuntu,22.04,2,4,200,poweredOn,platform,vault,10.2.30.140,2026-09-06,13.2,62.9,72.0
+dev-vault-07,dev,eu-west,euw-cl01,Ubuntu,22.04,2,4,500,poweredOn,platform,vault,10.4.30.97,2025-06-15,16.2,69.9,102.0
+pro-clickhouse-01,prod,us-east,use-cl01,Ubuntu,24.04,8,32,200,poweredOn,data,clickhouse,10.3.10.144,2026-07-31,16.7,28.8,365.0
+pro-clickhouse-02,prod,eu-west,euw-cl01,Ubuntu,22.04,2,4,100,poweredOff,data,clickhouse,10.4.10.143,2022-11-29,0.0,0.0,10.0
+pro-clickhouse-03,prod,sg-dc2,sg2-cl01,Ubuntu,22.04,16,64,50,poweredOn,data,clickhouse,10.2.10.173,2023-05-21,28.7,17.5,686.25
+pro-cms-01,prod,sg-dc1,sg1-cl01,Ubuntu,22.04,4,16,1000,poweredOn,web,cms,10.1.10.124,2025-09-29,56.1,69.9,295.0
+pro-cms-02,prod,sg-dc1,sg1-cl03,Ubuntu,24.04,2,4,100,poweredOn,web,cms,10.1.10.46,2023-10-27,36.6,60.9,77.5
+pro-cms-03,prod,sg-dc2,sg2-cl02,RHEL,8.10,2,4,200,poweredOn,web,cms,10.2.10.213,2026-08-11,14.6,60.1,90.0
+pro-consul-01,prod,eu-west,euw-cl01,RHEL,8.10,8,32,100,poweredOn,platform,consul,10.4.10.25,2026-08-26,20.2,58.3,352.5
+pro-consul-02,prod,eu-west,euw-cl01,Windows Server,2019,2,8,500,poweredOn,platform,consul,10.4.10.178,2026-07-31,5.9,26.6,147.5
+pro-consul-03,prod,sg-dc2,sg2-cl01,Windows Server,2019,8,32,1000,poweredOn,platform,consul,10.2.10.146,2025-11-10,69.9,56.4,465.0
+pro-consul-04,prod,sg-dc1,sg1-cl01,RHEL,8.10,4,16,50,poweredOff,platform,consul,10.1.10.196,2024-03-07,0.0,0.0,5.0
+pro-consul-05,prod,sg-dc2,sg2-cl01,Ubuntu,22.04,4,16,50,poweredOn,platform,consul,10.2.10.116,2022-12-29,34.3,79.7,176.25
+pro-fraud-check-01,prod,us-east,use-cl02,Ubuntu,22.04,2,8,1000,poweredOn,payments,fraud-check,10.3.10.253,2026-05-09,9.2,26.7,210.0
+pro-fraud-check-02,prod,eu-west,euw-cl01,Windows Server,2022,4,16,500,poweredOn,payments,fraud-check,10.4.10.237,2023-07-22,33.0,77.4,232.5
+pro-fraud-check-03,prod,eu-west,euw-cl01,Windows Server,2022,8,32,100,poweredOn,payments,fraud-check,10.4.10.200,2026-02-01,67.8,33.1,352.5
+pro-fraud-check-04,prod,eu-west,euw-cl01,Ubuntu,22.04,2,8,100,poweredOn,payments,fraud-check,10.4.10.13,2024-08-11,81.3,28.1,97.5
+pro-fraud-check-05,prod,sg-dc1,sg1-cl01,Ubuntu,24.04,2,8,1000,poweredOn,payments,fraud-check,10.1.10.57,2025-01-28,51.5,34.0,210.0
+pro-fraud-check-06,prod,us-east,use-cl02,Debian,12,2,8,500,poweredOn,payments,fraud-check,10.3.10.177,2023-05-20,57.2,34.1,147.5
+pro-fraud-check-07,prod,us-east,use-cl02,Ubuntu,24.04,4,16,100,poweredOn,payments,fraud-check,10.3.10.156,2022-11-22,33.8,47.0,182.5
+pro-frontend-01,prod,eu-west,euw-cl01,Ubuntu,22.04,2,4,100,poweredOn,web,frontend,10.4.10.106,2024-03-11,12.6,11.5,77.5
+pro-frontend-02,prod,sg-dc1,sg1-cl01,RHEL,8.10,32,128,500,poweredOn,web,frontend,10.1.10.83,2024-04-06,23.7,80.1,1422.5
+pro-frontend-03,prod,sg-dc2,sg2-cl01,RHEL,8.10,2,8,200,poweredOn,web,frontend,10.2.10.197,2026-01-08,27.0,63.0,110.0
+pro-frontend-04,prod,sg-dc1,sg1-cl03,Ubuntu,22.04,2,8,200,poweredOn,web,frontend,10.1.10.17,2026-05-31,12.0,36.6,110.0
+pro-frontend-05,prod,eu-west,euw-cl01,Ubuntu,22.04,4,16,100,suspended,web,frontend,10.4.10.42,2025-05-18,0.0,0.0,10.0
+pro-frontend-06,prod,us-east,use-cl02,Windows Server,2019,2,4,200,poweredOn,web,frontend,10.3.10.228,2026-01-30,41.1,71.6,90.0
+pro-frontend-07,prod,sg-dc2,sg2-cl02,RHEL,9.4,8,32,200,poweredOn,web,frontend,10.2.10.77,2026-01-06,28.8,37.4,365.0
+pro-frontend-08,prod,sg-dc1,sg1-cl02,RHEL,9.4,4,16,200,poweredOn,web,frontend,10.1.10.50,2026-07-13,21.1,74.1,195.0
+pro-gitlab-runner-01,prod,eu-west,euw-cl01,RHEL,9.4,4,16,50,poweredOn,platform,gitlab-runner,10.4.10.104,2025-05-31,23.2,44.8,176.25
+pro-gitlab-runner-02,prod,sg-dc2,sg2-cl01,RHEL,9.4,4,16,200,poweredOn,platform,gitlab-runner,10.2.10.66,2026-05-13,9.7,77.6,195.0
+pro-grafana-01,prod,eu-west,euw-cl01,Debian,12,2,8,200,poweredOn,observability,grafana,10.4.10.183,2024-06-20,9.3,59.9,110.0
+pro-grafana-02,prod,eu-west,euw-cl01,RHEL,8.10,8,32,200,poweredOn,observability,grafana,10.4.10.85,2024-08-28,21.9,31.6,365.0
+pro-grafana-03,prod,us-east,use-cl02,RHEL,9.4,16,64,50,poweredOn,observability,grafana,10.3.10.44,2023-01-09,17.2,58.9,686.25
+pro-grafana-04,prod,sg-dc2,sg2-cl01,Ubuntu,22.04,4,16,1000,poweredOn,observability,grafana,10.2.10.94,2023-10-24,37.7,66.5,295.0
+pro-grafana-05,prod,sg-dc2,sg2-cl02,Windows Server,2019,8,32,200,poweredOff,observability,grafana,10.2.10.116,2024-10-18,0.0,0.0,20.0
+pro-grafana-06,prod,us-east,use-cl02,Ubuntu,22.04,16,64,500,poweredOn,observability,grafana,10.3.10.215,2024-10-02,22.8,41.4,742.5
+pro-grafana-07,prod,sg-dc2,sg2-cl02,Debian,12,2,8,1000,poweredOn,observability,grafana,10.2.10.208,2025-02-21,33.5,33.5,210.0
+pro-grafana-08,prod,sg-dc2,sg2-cl02,RHEL,8.10,4,16,100,poweredOn,observability,grafana,10.2.10.240,2024-08-25,6.7,53.7,182.5
+pro-k8s-node-01,prod,sg-dc2,sg2-cl01,RHEL,8.10,16,64,50,poweredOff,platform,k8s-node,10.2.10.19,2023-07-31,0.0,0.0,5.0
+pro-k8s-node-02,prod,sg-dc2,sg2-cl01,Ubuntu,22.04,4,16,1000,poweredOn,platform,k8s-node,10.2.10.157,2023-03-24,44.9,34.0,295.0
+pro-k8s-node-03,prod,sg-dc2,sg2-cl02,Ubuntu,24.04,2,4,500,poweredOn,platform,k8s-node,10.2.10.159,2026-11-20,15.3,19.9,127.5
+pro-k8s-node-04,prod,eu-west,euw-cl01,Debian,12,8,32,50,poweredOn,platform,k8s-node,10.4.10.30,2024-08-04,83.8,56.1,346.25
+pro-kafka-01,prod,sg-dc2,sg2-cl02,Ubuntu,24.04,32,128,200,suspended,data,kafka,10.2.10.17,2024-09-06,0.0,0.0,20.0
+pro-kafka-02,prod,sg-dc1,sg1-cl01,Ubuntu,22.04,4,16,200,poweredOn,data,kafka,10.1.10.108,2026-08-13,8.4,61.0,195.0
+pro-kafka-03,prod,sg-dc2,sg2-cl02,Ubuntu,24.04,8,32,100,poweredOn,data,kafka,10.2.10.253,2023-01-06,36.1,40.3,352.5
+pro-kafka-04,prod,sg-dc2,sg2-cl01,Windows Server,2022,8,32,100,poweredOn,data,kafka,10.2.10.176,2023-07-29,20.0,46.9,352.5
+pro-kafka-05,prod,sg-dc2,sg2-cl01,RHEL,8.10,2,8,50,poweredOff,data,kafka,10.2.10.191,2024-01-23,0.0,0.0,5.0
+pro-kafka-06,prod,sg-dc2,sg2-cl02,Ubuntu,22.04,2,8,100,poweredOn,data,kafka,10.2.10.90,2023-03-12,40.6,33.6,97.5
+pro-kafka-07,prod,sg-dc2,sg2-cl02,Ubuntu,22.04,4,16,500,poweredOn,data,kafka,10.2.10.20,2022-12-12,61.5,18.0,232.5
+pro-keycloak-01,prod,sg-dc1,sg1-cl01,RHEL,9.4,8,32,1000,poweredOn,identity,keycloak,10.1.10.155,2025-02-05,7.2,52.8,465.0
+pro-keycloak-02,prod,eu-west,euw-cl01,Ubuntu,24.04,16,64,200,poweredOn,identity,keycloak,10.4.10.82,2026-07-05,49.4,68.4,705.0
+pro-keycloak-03,prod,us-east,use-cl01,RHEL,8.10,2,4,1000,poweredOn,identity,keycloak,10.3.10.172,2023-10-22,31.1,38.0,190.0
+pro-keycloak-04,prod,sg-dc1,sg1-cl01,Ubuntu,24.04,16,64,100,poweredOff,identity,keycloak,10.1.10.195,2023-06-14,0.0,0.0,10.0
+pro-keycloak-05,prod,sg-dc2,sg2-cl02,Ubuntu,24.04,4,16,1000,poweredOn,identity,keycloak,10.2.10.40,2023-07-08,14.5,44.5,295.0
+pro-keycloak-06,prod,sg-dc1,sg1-cl01,Ubuntu,22.04,2,8,50,poweredOn,identity,keycloak,10.1.10.254,2024-04-08,76.2,18.0,91.25
+pro-keycloak-07,prod,sg-dc2,sg2-cl02,Ubuntu,24.04,2,8,100,suspended,identity,keycloak,10.2.10.177,2026-06-18,0.0,0.0,10.0
+pro-keycloak-08,prod,sg-dc2,sg2-cl02,Windows Server,2019,8,32,50,poweredOn,identity,keycloak,10.2.10.154,2023-06-23,13.9,23.9,346.25
+pro-keycloak-09,prod,sg-dc1,sg1-cl02,Ubuntu,22.04,2,4,1000,poweredOn,identity,keycloak,10.1.10.145,2023-04-11,46.7,56.4,190.0
+pro-keycloak-10,prod,us-east,use-cl02,Ubuntu,24.04,16,64,200,poweredOff,identity,keycloak,10.3.10.236,2026-04-12,0.0,0.0,20.0
+pro-ldap-01,prod,sg-dc1,sg1-cl02,Ubuntu,22.04,4,16,500,poweredOn,identity,ldap,10.1.10.229,2025-08-20,38.4,54.8,232.5
+pro-ldap-02,prod,sg-dc1,sg1-cl02,Ubuntu,24.04,2,8,100,poweredOn,identity,ldap,10.1.10.254,2023-07-22,23.2,57.1,97.5
+pro-ldap-03,prod,sg-dc1,sg1-cl02,RHEL,9.4,2,8,500,poweredOn,identity,ldap,10.1.10.144,2023-12-11,41.5,39.0,147.5
+pro-ldap-04,prod,sg-dc1,sg1-cl01,RHEL,8.10,2,4,500,poweredOn,identity,ldap,10.1.10.236,2023-11-16,49.2,49.9,127.5
+pro-ldap-05,prod,eu-west,euw-cl01,Ubuntu,24.04,2,8,50,poweredOn,identity,ldap,10.4.10.249,2025-01-20,46.5,69.1,91.25
+pro-ldap-06,prod,sg-dc1,sg1-cl01,Ubuntu,22.04,2,4,50,poweredOn,identity,ldap,10.1.10.128,2024-10-01,38.3,38.8,71.25
+pro-ldap-07,prod,us-east,use-cl02,Ubuntu,22.04,2,4,200,poweredOff,identity,ldap,10.3.10.152,2026-05-08,0.0,0.0,20.0
+pro-ldap-08,prod,sg-dc2,sg2-cl02,Ubuntu,22.04,16,64,50,poweredOn,identity,ldap,10.2.10.235,2026-03-05,69.4,30.3,686.25
+pro-ldap-09,prod,sg-dc1,sg1-cl03,Ubuntu,22.04,4,16,200,poweredOn,identity,ldap,10.1.10.141,2023-09-20,87.0,22.9,195.0
+pro-ldap-10,prod,sg-dc2,sg2-cl01,Ubuntu,22.04,2,4,1000,poweredOn,identity,ldap,10.2.10.231,2023-02-10,21.7,64.2,190.0
+pro-ledger-01,prod,eu-west,euw-cl01,Ubuntu,24.04,16,64,50,poweredOn,payments,ledger,10.4.10.80,2026-01-07,36.6,59.6,686.25
+pro-ledger-02,prod,sg-dc2,sg2-cl02,RHEL,8.10,4,16,100,poweredOff,payments,ledger,10.2.10.222,2023-09-23,0.0,0.0,10.0
+pro-ledger-03,prod,sg-dc2,sg2-cl01,Ubuntu,24.04,2,8,100,poweredOn,payments,ledger,10.2.10.65,2023-03-26,8.6,45.0,97.5
+pro-loki-01,prod,us-east,use-cl02,Ubuntu,24.04,8,32,1000,poweredOn,observability,loki,10.3.10.110,2023-10-30,53.6,55.3,465.0
+pro-loki-02,prod,sg-dc2,sg2-cl02,Ubuntu,24.04,2,8,100,poweredOn,observability,loki,10.2.10.58,2023-05-07,1.9,57.9,97.5
+pro-loki-03,prod,sg-dc1,sg1-cl01,Windows Server,2019,2,4,200,poweredOn,observability,loki,10.1.10.114,2026-07-14,30.3,64.4,90.0
+pro-loki-04,prod,us-east,use-cl02,Debian,12,4,16,200,poweredOn,observability,loki,10.3.10.130,2023-12-16,13.6,31.8,195.0
+pro-loki-05,prod,sg-dc1,sg1-cl01,Ubuntu,22.04,2,8,50,poweredOn,observability,loki,10.1.10.173,2023-05-05,23.3,48.8,91.25
+pro-loki-06,prod,us-east,use-cl02,RHEL,9.4,4,16,500,poweredOn,observability,loki,10.3.10.41,2025-05-15,8.2,65.5,232.5
+pro-loki-07,prod,eu-west,euw-cl01,Windows Server,2019,2,4,500,poweredOn,observability,loki,10.4.10.140,2025-09-12,18.2,69.5,127.5
+pro-loki-08,prod,sg-dc2,sg2-cl02,Windows Server,2022,4,16,1000,poweredOn,observability,loki,10.2.10.77,2026-01-22,30.4,93.5,295.0
+pro-loki-09,prod,us-east,use-cl01,Windows Server,2022,2,8,50,poweredOff,observability,loki,10.3.10.192,2025-07-04,0.0,0.0,5.0
+pro-loki-10,prod,sg-dc1,sg1-cl01,Ubuntu,22.04,2,8,50,poweredOn,observability,loki,10.1.10.18,2024-04-05,35.2,82.2,91.25
+pro-nginx-edge-01,prod,sg-dc2,sg2-cl01,Ubuntu,22.04,2,8,200,poweredOn,web,nginx-edge,10.2.10.113,2026-04-28,44.6,34.7,110.0
+pro-nginx-edge-02,prod,sg-dc1,sg1-cl01,RHEL,9.4,2,8,100,poweredOn,web,nginx-edge,10.1.10.173,2023-12-09,31.0,54.0,97.5
+pro-nginx-edge-03,prod,sg-dc2,sg2-cl02,Debian,12,2,4,100,poweredOn,web,nginx-edge,10.2.10.194,2022-12-20,72.4,39.5,77.5
+pro-nginx-edge-04,prod,sg-dc1,sg1-cl03,Ubuntu,24.04,2,4,100,poweredOn,web,nginx-edge,10.1.10.175,2026-02-11,7.2,61.6,77.5
+pro-nginx-edge-05,prod,us-east,use-cl02,Ubuntu,22.04,2,8,200,poweredOn,web,nginx-edge,10.3.10.141,2024-03-13,12.8,91.4,110.0
+pro-nginx-edge-06,prod,sg-dc1,sg1-cl01,Debian,12,8,32,200,poweredOff,web,nginx-edge,10.1.10.183,2023-10-07,0.0,0.0,20.0
+pro-nginx-edge-07,prod,us-east,use-cl01,Ubuntu,22.04,2,4,1000,poweredOn,web,nginx-edge,10.3.10.32,2024-05-25,36.1,26.1,190.0
+pro-nginx-edge-08,prod,sg-dc1,sg1-cl03,Windows Server,2022,4,16,50,poweredOff,web,nginx-edge,10.1.10.188,2023-03-16,0.0,0.0,5.0
+pro-payment-api-01,prod,us-east,use-cl01,Windows Server,2022,2,4,50,poweredOn,payments,payment-api,10.3.10.164,2024-07-16,23.7,58.5,71.25
+pro-payment-api-02,prod,sg-dc2,sg2-cl01,Windows Server,2019,4,16,200,poweredOn,payments,payment-api,10.2.10.143,2024-08-17,7.3,10.1,195.0
+pro-payment-api-03,prod,sg-dc2,sg2-cl02,RHEL,9.4,2,4,200,poweredOn,payments,payment-api,10.2.10.115,2026-06-26,61.5,73.7,90.0
+pro-payment-api-04,prod,sg-dc2,sg2-cl02,Ubuntu,22.04,4,16,500,poweredOn,payments,payment-api,10.2.10.23,2023-04-29,1.6,35.6,232.5
+pro-payment-api-05,prod,sg-dc2,sg2-cl01,RHEL,8.10,32,128,50,poweredOn,payments,payment-api,10.2.10.72,2024-08-27,11.8,46.6,1366.25
+pro-postgres-01,prod,sg-dc1,sg1-cl03,Ubuntu,24.04,2,4,500,poweredOn,data,postgres,10.1.10.38,2025-08-12,16.3,38.2,127.5
+pro-postgres-02,prod,sg-dc1,sg1-cl02,Windows Server,2022,8,32,50,poweredOn,data,postgres,10.1.10.222,2026-09-05,5.2,41.7,346.25
+pro-postgres-03,prod,sg-dc2,sg2-cl01,RHEL,8.10,2,8,50,poweredOn,data,postgres,10.2.10.67,2025-10-22,54.0,36.8,91.25
+pro-postgres-04,prod,sg-dc2,sg2-cl02,Ubuntu,24.04,2,4,100,poweredOn,data,postgres,10.2.10.128,2024-10-16,55.1,27.6,77.5
+pro-postgres-05,prod,sg-dc1,sg1-cl01,Ubuntu,22.04,32,128,100,poweredOn,data,postgres,10.1.10.186,2025-05-27,21.6,42.3,1372.5
+pro-prometheus-01,prod,sg-dc1,sg1-cl03,Windows Server,2019,8,32,100,poweredOn,observability,prometheus,10.1.10.226,2024-11-11,21.8,18.0,352.5
+pro-prometheus-02,prod,sg-dc2,sg2-cl01,RHEL,9.4,2,8,500,poweredOn,observability,prometheus,10.2.10.37,2026-08-30,46.5,58.3,147.5
+pro-prometheus-03,prod,us-east,use-cl02,Ubuntu,22.04,8,32,100,poweredOn,observability,prometheus,10.3.10.204,2024-10-19,14.5,39.9,352.5
+pro-prometheus-04,prod,sg-dc2,sg2-cl01,Ubuntu,22.04,4,16,1000,poweredOn,observability,prometheus,10.2.10.134,2023-02-07,30.5,39.1,295.0
+pro-spark-worker-01,prod,sg-dc1,sg1-cl01,Ubuntu,22.04,4,16,200,poweredOn,data,spark-worker,10.1.10.104,2023-03-01,20.4,59.2,195.0
+pro-spark-worker-02,prod,sg-dc2,sg2-cl02,RHEL,8.10,2,4,500,poweredOn,data,spark-worker,10.2.10.248,2024-07-04,12.1,17.5,127.5
+pro-spark-worker-03,prod,us-east,use-cl01,RHEL,9.4,2,4,50,poweredOn,data,spark-worker,10.3.10.36,2025-03-25,36.5,46.3,71.25
+pro-spark-worker-04,prod,sg-dc2,sg2-cl01,Windows Server,2022,4,16,50,poweredOn,data,spark-worker,10.2.10.159,2024-06-25,46.5,49.8,176.25
+pro-spark-worker-05,prod,sg-dc2,sg2-cl02,Ubuntu,22.04,16,64,50,poweredOn,data,spark-worker,10.2.10.166,2025-08-14,29.0,31.0,686.25
+pro-spark-worker-06,prod,us-east,use-cl02,Windows Server,2019,8,32,50,poweredOn,data,spark-worker,10.3.10.55,2022-11-05,44.7,23.0,346.25
+pro-vault-01,prod,sg-dc1,sg1-cl03,RHEL,8.10,8,32,200,poweredOn,platform,vault,10.1.10.126,2025-09-18,53.5,19.8,365.0
+pro-vault-02,prod,sg-dc1,sg1-cl03,RHEL,9.4,2,4,200,poweredOn,platform,vault,10.1.10.111,2025-03-15,23.1,60.7,90.0
+pro-vault-03,prod,sg-dc2,sg2-cl02,Ubuntu,24.04,2,8,200,poweredOff,platform,vault,10.2.10.251,2024-09-05,0.0,0.0,20.0
+pro-vault-04,prod,sg-dc1,sg1-cl01,RHEL,9.4,2,4,500,poweredOn,platform,vault,10.1.10.132,2023-01-05,37.1,70.7,127.5
+pro-vault-05,prod,eu-west,euw-cl01,Windows Server,2022,2,8,100,poweredOn,platform,vault,10.4.10.98,2026-09-08,25.8,32.4,97.5
+pro-vault-06,prod,sg-dc1,sg1-cl01,Windows Server,2019,16,64,100,poweredOn,platform,vault,10.1.10.143,2025-06-15,23.3,52.5,692.5
+pro-vault-07,prod,sg-dc1,sg1-cl02,Ubuntu,22.04,2,4,500,poweredOn,platform,vault,10.1.10.160,2025-02-23,10.0,53.3,127.5
+sta-clickhouse-01,staging,sg-dc2,sg2-cl02,Ubuntu,24.04,2,4,50,poweredOff,data,clickhouse,10.2.20.155,2025-03-01,0.0,0.0,5.0
+sta-clickhouse-02,staging,sg-dc1,sg1-cl01,Windows Server,2019,2,8,500,poweredOn,data,clickhouse,10.1.20.60,2025-08-28,22.3,49.2,118.0
+sta-clickhouse-03,staging,eu-west,euw-cl01,Ubuntu,24.04,8,32,1000,poweredOn,data,clickhouse,10.4.20.195,2024-01-13,58.6,50.4,372.0
+sta-cms-01,staging,eu-west,euw-cl01,Windows Server,2022,2,8,1000,poweredOff,web,cms,10.4.20.212,2026-11-25,0.0,0.0,100.0
+sta-cms-02,staging,sg-dc1,sg1-cl02,Ubuntu,22.04,2,4,100,poweredOn,web,cms,10.1.20.220,2024-03-16,19.5,67.8,62.0
+sta-cms-03,staging,eu-west,euw-cl01,Windows Server,2019,2,8,500,poweredOn,web,cms,10.4.20.174,2023-02-23,19.1,84.0,118.0
+sta-cms-04,staging,us-east,use-cl01,Ubuntu,24.04,2,4,1000,poweredOn,web,cms,10.3.20.153,2023-11-09,41.7,49.2,152.0
+sta-consul-01,staging,us-east,use-cl01,Windows Server,2022,4,16,50,poweredOn,platform,consul,10.3.20.105,2022-10-31,19.4,40.5,141.0
+sta-consul-02,staging,eu-west,euw-cl01,Windows Server,2022,2,4,500,poweredOn,platform,consul,10.4.20.108,2022-12-07,15.1,32.2,102.0
+sta-fraud-check-01,staging,sg-dc2,sg2-cl01,RHEL,9.4,2,8,1000,poweredOn,payments,fraud-check,10.2.20.101,2024-04-12,31.1,41.7,168.0
+sta-fraud-check-02,staging,sg-dc2,sg2-cl01,Debian,12,2,8,100,poweredOn,payments,fraud-check,10.2.20.100,2024-02-04,36.0,46.7,78.0
+sta-fraud-check-03,staging,sg-dc2,sg2-cl02,Ubuntu,24.04,2,8,50,poweredOn,payments,fraud-check,10.2.20.42,2023-12-04,27.3,44.9,73.0
+sta-fraud-check-04,staging,sg-dc1,sg1-cl03,Ubuntu,24.04,2,4,500,poweredOn,payments,fraud-check,10.1.20.119,2023-08-17,46.2,40.2,102.0
+sta-frontend-01,staging,sg-dc1,sg1-cl02,Ubuntu,22.04,8,32,100,poweredOn,web,frontend,10.1.20.93,2026-08-25,21.6,48.8,282.0
+sta-frontend-02,staging,sg-dc1,sg1-cl03,RHEL,9.4,4,16,1000,poweredOn,web,frontend,10.1.20.237,2024-04-09,15.8,51.3,236.0
+sta-frontend-03,staging,sg-dc2,sg2-cl01,Ubuntu,22.04,4,16,200,poweredOn,web,frontend,10.2.20.25,2026-11-20,44.1,63.2,156.0
+sta-frontend-04,staging,us-east,use-cl02,Ubuntu,22.04,2,8,200,poweredOn,web,frontend,10.3.20.122,2024-03-04,55.5,59.2,88.0
+sta-frontend-05,staging,eu-west,euw-cl01,Windows Server,2022,16,64,1000,suspended,web,frontend,10.4.20.103,2025-09-02,0.0,0.0,100.0
+sta-gitlab-runner-01,staging,sg-dc1,sg1-cl03,Debian,12,2,4,200,poweredOn,platform,gitlab-runner,10.1.20.74,2022-12-22,10.2,47.2,72.0
+sta-gitlab-runner-02,staging,sg-dc1,sg1-cl03,RHEL,9.4,4,16,200,poweredOn,platform,gitlab-runner,10.1.20.124,2023-08-25,37.7,28.2,156.0
+sta-grafana-01,staging,sg-dc2,sg2-cl02,RHEL,8.10,4,16,500,poweredOn,observability,grafana,10.2.20.124,2024-12-16,57.9,62.4,186.0
+sta-grafana-02,staging,sg-dc2,sg2-cl01,Ubuntu,22.04,2,4,100,poweredOn,observability,grafana,10.2.20.53,2024-12-29,53.2,62.1,62.0
+sta-grafana-03,staging,sg-dc2,sg2-cl02,Windows Server,2022,2,8,100,poweredOff,observability,grafana,10.2.20.190,2025-10-18,0.0,0.0,10.0
+sta-k8s-node-01,staging,us-east,use-cl01,Ubuntu,22.04,32,128,100,poweredOn,platform,k8s-node,10.3.20.201,2025-12-30,59.9,43.5,1098.0
+sta-k8s-node-02,staging,sg-dc2,sg2-cl01,Ubuntu,24.04,4,16,100,poweredOn,platform,k8s-node,10.2.20.36,2026-07-02,11.8,28.0,146.0
+sta-k8s-node-03,staging,sg-dc2,sg2-cl02,RHEL,8.10,8,32,100,poweredOn,platform,k8s-node,10.2.20.237,2026-08-01,49.6,20.1,282.0
+sta-k8s-node-04,staging,eu-west,euw-cl01,Ubuntu,22.04,2,4,200,poweredOff,platform,k8s-node,10.4.20.111,2026-04-07,0.0,0.0,20.0
+sta-kafka-01,staging,us-east,use-cl02,Windows Server,2019,4,16,50,poweredOn,data,kafka,10.3.20.234,2023-09-17,18.2,56.9,141.0
+sta-keycloak-01,staging,sg-dc1,sg1-cl02,Windows Server,2019,4,16,100,poweredOn,identity,keycloak,10.1.20.244,2024-01-03,7.5,68.3,146.0
+sta-keycloak-02,staging,us-east,use-cl01,RHEL,9.4,2,8,500,poweredOn,identity,keycloak,10.3.20.126,2023-05-09,40.6,27.3,118.0
+sta-keycloak-03,staging,us-east,use-cl02,Ubuntu,22.04,2,8,100,suspended,identity,keycloak,10.3.20.102,2023-08-17,0.0,0.0,10.0
+sta-keycloak-04,staging,sg-dc2,sg2-cl01,RHEL,9.4,2,8,100,poweredOn,identity,keycloak,10.2.20.201,2023-08-21,13.9,71.0,78.0
+sta-keycloak-05,staging,us-east,use-cl02,Ubuntu,22.04,2,8,100,poweredOn,identity,keycloak,10.3.20.227,2023-10-09,40.4,50.1,78.0
+sta-ldap-01,staging,sg-dc1,sg1-cl01,Ubuntu,24.04,2,8,1000,poweredOn,identity,ldap,10.1.20.197,2023-02-23,30.0,12.5,168.0
+sta-ldap-02,staging,eu-west,euw-cl01,RHEL,9.4,2,8,500,poweredOff,identity,ldap,10.4.20.246,2026-02-04,0.0,0.0,50.0
+sta-ldap-03,staging,sg-dc2,sg2-cl02,Ubuntu,22.04,8,32,1000,poweredOn,identity,ldap,10.2.20.210,2024-12-05,40.5,45.8,372.0
+sta-ldap-04,staging,us-east,use-cl01,Ubuntu,24.04,8,32,500,poweredOff,identity,ldap,10.3.20.135,2026-04-26,0.0,0.0,50.0
+sta-ldap-05,staging,sg-dc2,sg2-cl02,Ubuntu,24.04,2,4,100,poweredOn,identity,ldap,10.2.20.124,2025-08-11,57.4,52.5,62.0
+sta-ldap-06,staging,sg-dc2,sg2-cl02,Ubuntu,22.04,4,16,50,poweredOn,identity,ldap,10.2.20.201,2024-09-03,43.4,51.0,141.0
+sta-ledger-01,staging,eu-west,euw-cl01,Windows Server,2022,2,4,1000,poweredOn,payments,ledger,10.4.20.193,2025-02-26,54.2,69.1,152.0
+sta-loki-01,staging,eu-west,euw-cl01,Ubuntu,24.04,2,4,200,poweredOn,observability,loki,10.4.20.33,2025-10-15,54.0,24.4,72.0
+sta-loki-02,staging,us-east,use-cl01,RHEL,9.4,2,4,100,poweredOn,observability,loki,10.3.20.43,2024-02-18,12.1,30.4,62.0
+sta-payment-api-01,staging,sg-dc2,sg2-cl02,Ubuntu,24.04,2,8,1000,poweredOff,payments,payment-api,10.2.20.249,2025-07-25,0.0,0.0,100.0
+sta-payment-api-02,staging,sg-dc1,sg1-cl03,Windows Server,2022,16,64,50,poweredOn,payments,payment-api,10.1.20.9,2025-07-23,65.7,39.1,549.0
+sta-payment-api-03,staging,sg-dc1,sg1-cl02,Ubuntu,24.04,8,32,200,poweredOn,payments,payment-api,10.1.20.121,2023-11-19,22.3,48.2,292.0
+sta-postgres-01,staging,us-east,use-cl02,Ubuntu,22.04,2,8,1000,poweredOn,data,postgres,10.3.20.145,2023-04-15,36.0,62.7,168.0
+sta-postgres-02,staging,sg-dc1,sg1-cl02,RHEL,9.4,4,16,1000,poweredOn,data,postgres,10.1.20.171,2025-02-14,53.7,47.3,236.0
+sta-prometheus-01,staging,sg-dc1,sg1-cl02,Ubuntu,22.04,2,4,100,poweredOn,observability,prometheus,10.1.20.152,2025-05-10,40.3,13.2,62.0
+sta-spark-worker-01,staging,sg-dc1,sg1-cl03,Ubuntu,24.04,32,128,200,poweredOn,data,spark-worker,10.1.20.225,2023-07-07,79.3,24.6,1108.0
+sta-spark-worker-02,staging,sg-dc1,sg1-cl03,Ubuntu,22.04,4,16,200,poweredOn,data,spark-worker,10.1.20.216,2023-01-10,28.1,75.9,156.0
+sta-spark-worker-03,staging,us-east,use-cl02,RHEL,9.4,2,8,500,poweredOn,data,spark-worker,10.3.20.170,2023-08-12,24.2,29.2,118.0
+tes-fraud-check-01,test,eu-west,euw-cl01,RHEL,8.10,4,16,500,poweredOn,payments,fraud-check,10.4.40.6,2026-11-17,56.7,41.8,186.0
+tes-fraud-check-02,test,sg-dc1,sg1-cl02,Ubuntu,24.04,2,8,1000,poweredOff,payments,fraud-check,10.1.40.238,2024-01-24,0.0,0.0,100.0
+tes-gitlab-runner-01,test,eu-west,euw-cl01,Ubuntu,22.04,8,32,50,poweredOn,platform,gitlab-runner,10.4.40.133,2025-05-10,48.4,57.3,277.0
+tes-grafana-01,test,sg-dc1,sg1-cl03,Ubuntu,22.04,2,4,500,poweredOn,observability,grafana,10.1.40.139,2026-10-28,17.1,48.3,102.0
+tes-grafana-02,test,sg-dc1,sg1-cl01,Ubuntu,24.04,4,16,50,poweredOn,observability,grafana,10.1.40.167,2023-07-07,17.8,35.7,141.0
+tes-keycloak-01,test,eu-west,euw-cl01,RHEL,8.10,8,32,200,poweredOn,identity,keycloak,10.4.40.66,2026-06-16,42.8,49.5,292.0
+tes-keycloak-02,test,sg-dc1,sg1-cl03,Ubuntu,24.04,2,4,500,poweredOn,identity,keycloak,10.1.40.106,2025-05-07,21.2,31.9,102.0
+tes-keycloak-03,test,sg-dc2,sg2-cl01,Ubuntu,22.04,2,4,50,poweredOn,identity,keycloak,10.2.40.214,2022-10-27,25.3,66.2,57.0
+tes-keycloak-04,test,sg-dc1,sg1-cl01,RHEL,8.10,4,16,1000,poweredOn,identity,keycloak,10.1.40.244,2025-12-07,26.7,39.7,236.0
+tes-keycloak-05,test,sg-dc2,sg2-cl02,Ubuntu,22.04,8,32,100,poweredOn,identity,keycloak,10.2.40.4,2026-11-30,26.7,45.4,282.0
+tes-ldap-01,test,sg-dc1,sg1-cl03,Ubuntu,22.04,2,8,500,poweredOff,identity,ldap,10.1.40.210,2022-11-18,0.0,0.0,50.0
+tes-ldap-02,test,sg-dc1,sg1-cl03,Ubuntu,24.04,2,8,100,poweredOff,identity,ldap,10.1.40.121,2025-05-21,0.0,0.0,10.0
+tes-loki-01,test,sg-dc1,sg1-cl02,Ubuntu,22.04,2,4,50,poweredOn,observability,loki,10.1.40.138,2024-07-06,64.4,84.1,57.0
+tes-nginx-edge-01,test,sg-dc1,sg1-cl03,Ubuntu,24.04,8,32,500,poweredOn,web,nginx-edge,10.1.40.44,2024-04-17,47.3,54.7,322.0
+tes-nginx-edge-02,test,sg-dc2,sg2-cl01,Windows Server,2019,2,4,100,poweredOn,web,nginx-edge,10.2.40.81,2022-12-08,10.7,45.8,62.0
+tes-payment-api-01,test,sg-dc2,sg2-cl02,Ubuntu,24.04,2,4,1000,poweredOn,payments,payment-api,10.2.40.107,2026-08-11,42.6,40.7,152.0
+tes-payment-api-02,test,sg-dc2,sg2-cl02,Windows Server,2019,2,4,50,poweredOn,payments,payment-api,10.2.40.107,2024-09-27,56.4,38.2,57.0
+tes-payment-api-03,test,sg-dc1,sg1-cl03,RHEL,8.10,8,32,100,suspended,payments,payment-api,10.1.40.115,2026-03-12,0.0,0.0,10.0
+tes-spark-worker-01,test,sg-dc1,sg1-cl02,RHEL,8.10,2,8,1000,poweredOn,data,spark-worker,10.1.40.68,2023-11-29,39.0,83.0,168.0
+tes-vault-01,test,sg-dc2,sg2-cl02,Windows Server,2019,4,16,50,poweredOn,platform,vault,10.2.40.118,2024-01-19,86.0,30.0,141.0
